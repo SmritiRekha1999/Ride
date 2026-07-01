@@ -1,0 +1,18 @@
+.ride-progress-banner {
+  position: absolute;
+  top: 60px;
+  left: 16px;
+  right: 16px;
+  background-color: #2a2a2a;
+  padding: 14px 16px;
+  border-radius: 10px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+  text-align: center;
+}
+
+.ride-progress-banner p {
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 600;
+  margin: 0;
+}

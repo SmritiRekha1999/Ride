@@ -1,0 +1,81 @@
+.driver-completed-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(10, 10, 10, 0.75);
+  backdrop-filter: blur(4px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 10;
+}
+
+.driver-completed-card {
+  background-color: #1f2022;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  padding: 32px 24px;
+  border-radius: 20px;
+  width: 90%;
+  max-width: 360px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+  font-family: 'Space Grotesk', 'Segoe UI', sans-serif;
+}
+
+.completed-icon {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background-color: rgba(0, 200, 83, 0.15);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 0 0 1px rgba(0, 200, 83, 0.25);
+}
+
+.checkmark {
+  color: #00c853;
+  font-size: 30px;
+  font-weight: 700;
+}
+
+.driver-completed-card h2 {
+  color: #ffffff;
+  margin: 0;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.completed-message {
+  color: #9a9ba3;
+  font-size: 14px;
+  text-align: center;
+  margin: 0;
+}
+
+.next-ride-btn {
+  width: 100%;
+  padding: 14px;
+  border-radius: 10px;
+  border: none;
+  background-color: #00c853;
+  color: #000000;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.15s ease, opacity 0.15s ease;
+}
+
+.next-ride-btn:hover {
+  transform: translateY(-1px);
+  opacity: 0.92;
+}
+
+.next-ride-btn:active {
+  transform: translateY(0);
+}

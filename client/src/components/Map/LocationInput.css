@@ -1,0 +1,20 @@
+.location-input {
+  width: 100%;
+  padding: 13px 14px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background-color: #17181a;
+  color: #ffffff;
+  font-size: 15px;
+  font-family: inherit;
+  transition: border-color 0.15s ease;
+}
+
+.location-input::placeholder {
+  color: #6b6c72;
+}
+
+.location-input:focus {
+  outline: none;
+  border-color: #00c853;
+}
